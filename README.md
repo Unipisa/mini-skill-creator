@@ -11,6 +11,12 @@ The installation-only gate is intentionally conservative. A mini-skill must neve
 
 ## Install Mini-skill Creator
 
+### Download the ZIP
+
+Download [`mini-skill-creator-1.0.1.zip`](https://github.com/Unipisa/mini-skill-creator/raw/refs/heads/main/dist/mini-skill-creator-1.0.1.zip) and verify it against [`SHA256SUMS.txt`](https://github.com/Unipisa/mini-skill-creator/raw/refs/heads/main/dist/SHA256SUMS.txt).
+
+Extract the archive. It contains one `mini-skill-creator/` directory; move that complete directory into the personal or project skills location supported by your harness. Do not copy only `SKILL.md` because this skill requires its scripts, references, metadata, and documentation.
+
 ### Codex
 
 Ask the built-in installer:
@@ -57,6 +63,14 @@ Run the test suite with:
 ```bash
 node --test tests/*.test.mjs
 ```
+
+Build the versioned installation archive with:
+
+```bash
+node scripts/build-package.mjs
+```
+
+The build is deterministic for unchanged inputs and writes the ZIP plus `SHA256SUMS.txt` under `dist/`.
 
 ## Security boundary
 

@@ -17,6 +17,7 @@ test("SKILL.md has valid minimal frontmatter", async () => {
   assert.ok(description && description.length <= 1024);
   assert.doesNotMatch(description, /[<>]/);
   assert.doesNotMatch(content, /^\s*\[TODO:[^\n]*\]\s*$/m);
+  assert.match(match[1], /^\s{2}version:\s*"1\.0\.1"$/m);
 });
 
 test("UI metadata is consistent with the skill", async () => {

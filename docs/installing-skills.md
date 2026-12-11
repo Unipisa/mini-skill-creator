@@ -4,6 +4,8 @@ Last verified: 11 December 2026.
 
 This guide is for complete Agent Skills directories, especially skills that contain scripts or operational MCP dependencies. Harness behavior changes over time: verify the linked primary documentation before publishing generated instructions.
 
+Mini-skill Creator itself is available as a complete [versioned ZIP](https://github.com/Unipisa/mini-skill-creator/raw/refs/heads/main/dist/mini-skill-creator-1.0.1.zip) with a published [SHA-256 checksum](https://github.com/Unipisa/mini-skill-creator/raw/refs/heads/main/dist/SHA256SUMS.txt). After verification, extract its single root directory and follow the harness-specific placement below.
+
 ## Safety baseline
 
 Before installation:

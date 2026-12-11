@@ -1,6 +1,8 @@
 ---
 name: mini-skill-creator
 description: Convert a skill ZIP into one bounded Markdown companion. Summarize instruction-only skills, but switch to installation-only guidance whenever the source contains scripts or operational MCP contacts. Use when a user needs a portable mini-skill, multilingual prompts, HTML embedding, or harness-specific installation help.
+metadata:
+  version: "1.0.1"
 ---
 
 # Mini-skill Creator
