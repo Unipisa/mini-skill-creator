@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mini-skill Creator"
+  short_description: "Summarize or route skill ZIPs safely"
+  default_prompt: "Use $mini-skill-creator to turn this skill ZIP into a compact Markdown companion with installation guidance."
